@@ -1,4 +1,4 @@
 package org.example;
 
-public class newc {
+public class UC3 {
 }
